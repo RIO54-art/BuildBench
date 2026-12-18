@@ -1,0 +1,155 @@
+[
+  {
+    "id": "arduino-uno",
+    "title": "Arduino Uno R3",
+    "localPath": "/assets/components/arduino_uno.jpg",
+    "success": true,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Arduino Uno - R3.jpg"
+  },
+  {
+    "id": "esp32",
+    "title": "ESP32 DevKit WROOM",
+    "localPath": "/assets/components/esp32.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:ESP32 Espressif ESP-WROOM-32.jpg"
+  },
+  {
+    "id": "raspberry-pi-4",
+    "title": "Raspberry Pi 4 Model B",
+    "localPath": "/assets/components/raspberry_pi_4.jpg",
+    "success": true,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:Raspberry Pi 4 Model B - Side.jpg"
+  },
+  {
+    "id": "hc-sr04",
+    "title": "HC-SR04 Ultrasonic Distance Sensor",
+    "localPath": "/assets/components/hc_sr04.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC0 Public Domain",
+    "license": "CC0",
+    "wiki_file": "File:HC-SR04 ultrasonic sensor.jpg"
+  },
+  {
+    "id": "sg90",
+    "title": "SG90 Micro 9g Servo Motor",
+    "localPath": "/assets/components/sg90_servo.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:Micro servo 9g SG90.jpg"
+  },
+  {
+    "id": "dc-motor",
+    "title": "Micro DC Motor",
+    "localPath": "/assets/components/dc_motor.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Small DC motor.jpg"
+  },
+  {
+    "id": "stepper-motor",
+    "title": "NEMA 17 Stepper Motor",
+    "localPath": "/assets/components/nema17_stepper.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Stepper motor bipolar NEMA17.jpg"
+  },
+  {
+    "id": "l298n",
+    "title": "L298N Dual H-Bridge Motor Driver Module",
+    "localPath": "/assets/components/l298n_driver.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:L298N dual H-bridge motor driver board.jpg"
+  },
+  {
+    "id": "breadboard",
+    "title": "Solderless Half-Size Breadboard",
+    "localPath": "/assets/components/solderless_breadboard.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC0 Public Domain",
+    "license": "CC0",
+    "wiki_file": "File:Breadboard half.jpg"
+  },
+  {
+    "id": "resistor",
+    "title": "Through-Hole Resistor",
+    "localPath": "/assets/components/resistor.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Electronic-Component-Resistor.jpg"
+  },
+  {
+    "id": "capacitor",
+    "title": "Radial Electrolytic Capacitor",
+    "localPath": "/assets/components/capacitor.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Radial aluminum electrolytic capacitors.jpg"
+  },
+  {
+    "id": "oled-display",
+    "title": "0.96 inch I2C OLED Display",
+    "localPath": "/assets/components/oled_096.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:OLED Display Module 0.96 inch I2C.jpg"
+  },
+  {
+    "id": "relay-module",
+    "title": "5V Optocoupled Relay Module",
+    "localPath": "/assets/components/relay_module.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:Solid state relay module.jpg"
+  },
+  {
+    "id": "bme280",
+    "title": "BME280 Environmental Sensor Breakout",
+    "localPath": "/assets/components/bme280_sensor.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:BME280 Breakout board.jpg"
+  },
+  {
+    "id": "mpu6050",
+    "title": "MPU-6050 6-DoF Sensor",
+    "localPath": "/assets/components/mpu6050_gyro.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC-BY-SA 4.0",
+    "wiki_file": "File:MPU-6050 breakout board.jpg"
+  },
+  {
+    "id": "mini-cnc-plotter",
+    "title": "Mini CNC 2.5D Plotter",
+    "localPath": "/assets/projects/mini_cnc_plotter.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Small CNC Mill.jpg"
+  },
+  {
+    "id": "wireless-weather-station",
+    "title": "Wireless Telemetry Weather Station",
+    "localPath": "/assets/projects/wireless_weather_station.jpg",
+    "success": false,
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC-BY-SA 3.0",
+    "wiki_file": "File:Davis Vantage Pro2 weather station.jpg"
+  }
+]

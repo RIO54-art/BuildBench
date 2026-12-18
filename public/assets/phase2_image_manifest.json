@@ -1,0 +1,182 @@
+[
+  {
+    "filename": "raspberry_pi_pico.jpg",
+    "category": "components",
+    "name": "Raspberry Pi Pico",
+    "status": "downloaded",
+    "bytes": 194553,
+    "attribution": "Profpcde / CC0",
+    "license": "CC0"
+  },
+  {
+    "filename": "stm32_blue_pill.jpg",
+    "category": "components",
+    "name": "STM32 Blue Pill",
+    "status": "downloaded",
+    "bytes": 77006,
+    "attribution": "Avandalen / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "filename": "dht22_sensor.jpg",
+    "category": "components",
+    "name": "DHT22 Temperature & Humidity Sensor",
+    "status": "downloaded",
+    "bytes": 38753,
+    "attribution": "Suyash Dwivedi / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "filename": "pir_motion.jpg",
+    "category": "components",
+    "name": "PIR Motion Sensor HC-SR501",
+    "status": "not_found"
+  },
+  {
+    "filename": "soil_moisture.jpg",
+    "category": "components",
+    "name": "Capacitive Soil Moisture Sensor",
+    "status": "not_found"
+  },
+  {
+    "filename": "ldr_sensor.jpg",
+    "category": "components",
+    "name": "LDR Light Sensor Module",
+    "status": "downloaded",
+    "bytes": 246439,
+    "attribution": "Andy Oakley / CC0",
+    "license": "CC0"
+  },
+  {
+    "filename": "stepper_28byj.jpg",
+    "category": "components",
+    "name": "28BYJ-48 Stepper Motor",
+    "status": "not_found"
+  },
+  {
+    "filename": "l298n_driver.jpg",
+    "category": "components",
+    "name": "L298N Motor Driver",
+    "status": "not_found"
+  },
+  {
+    "filename": "a4988_driver.jpg",
+    "category": "components",
+    "name": "A4988 Stepper Driver",
+    "status": "not_found"
+  },
+  {
+    "filename": "uln2003_driver.jpg",
+    "category": "components",
+    "name": "ULN2003 Stepper Driver",
+    "status": "downloaded",
+    "bytes": 179477,
+    "attribution": "Kushagra Keshari / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "filename": "oled_096.jpg",
+    "category": "components",
+    "name": "0.96 inch I2C OLED",
+    "status": "not_found"
+  },
+  {
+    "filename": "lcd_1602.jpg",
+    "category": "components",
+    "name": "16x2 I2C Character LCD",
+    "status": "downloaded",
+    "bytes": 102089,
+    "attribution": "Retired electrician / CC0",
+    "license": "CC0"
+  },
+  {
+    "filename": "max7219_matrix.jpg",
+    "category": "components",
+    "name": "MAX7219 8x8 LED Matrix",
+    "status": "not_found"
+  },
+  {
+    "filename": "nrf24l01.jpg",
+    "category": "components",
+    "name": "NRF24L01+ Wireless Transceiver",
+    "status": "not_found"
+  },
+  {
+    "filename": "hc05_bluetooth.jpg",
+    "category": "components",
+    "name": "HC-05 Bluetooth Module",
+    "status": "downloaded",
+    "bytes": 59811,
+    "attribution": "Angelino Fernando Nhampossa / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "filename": "lm2596_buck.jpg",
+    "category": "components",
+    "name": "LM2596 DC-DC Buck Converter",
+    "status": "not_found"
+  },
+  {
+    "filename": "tp4056_charger.jpg",
+    "category": "components",
+    "name": "TP4056 1A Li-Ion Charger",
+    "status": "not_found"
+  },
+  {
+    "filename": "jumper_wires.jpg",
+    "category": "components",
+    "name": "Dupont Jumper Wires",
+    "status": "not_found"
+  },
+  {
+    "filename": "robotic_arm_4dof.jpg",
+    "category": "projects",
+    "name": "4-DOF Robotic Arm",
+    "status": "downloaded",
+    "bytes": 12754,
+    "attribution": "Dirk H\u00fcnniger / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "filename": "macro_keypad_ble.jpg",
+    "category": "projects",
+    "name": "BLE Mechanical Macropad",
+    "status": "not_found"
+  },
+  {
+    "filename": "digital_sound_meter.jpg",
+    "category": "projects",
+    "name": "Digital Sound Level Meter",
+    "status": "downloaded",
+    "bytes": 94732,
+    "attribution": "Michael Philip Manheim / Public domain",
+    "license": "Public domain"
+  },
+  {
+    "filename": "mppt_charge_controller.jpg",
+    "category": "projects",
+    "name": "MPPT Solar Charge Controller",
+    "status": "downloaded",
+    "bytes": 140958,
+    "attribution": "Gleason, Brian P. / Public domain",
+    "license": "Public domain"
+  },
+  {
+    "filename": "lora_environmental_node.jpg",
+    "category": "projects",
+    "name": "LoRa Long-Range Environmental Node",
+    "status": "downloaded",
+    "bytes": 129770,
+    "attribution": "Nguyen, Vincent K. / Public domain",
+    "license": "Public domain"
+  },
+  {
+    "filename": "structural_vibration_monitor.jpg",
+    "category": "projects",
+    "name": "Structural Vibration Monitor",
+    "status": "downloaded",
+    "bytes": 309465,
+    "attribution": "Mao, Shitong; Zhang, Zhenwei; Khalifa, Yassin; Donohue, Cara; Coyle, James L; Sejdic, Ervin / CC BY 4.0",
+    "license": "CC BY 4.0"
+  }
+]

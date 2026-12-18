@@ -1,0 +1,282 @@
+{
+  "version": "1.0.0",
+  "models": {
+    "arduino": {
+      "id": "arduino",
+      "name": "Arduino Uno R3",
+      "format": "glb",
+      "file": "/assets/models/arduino_uno_r3.glb",
+      "license": {
+        "type": "MIT / CC0 (Public Domain)",
+        "originalHardwareDesign": "Creative Commons Attribution Share-Alike (CC BY-SA) - Arduino LLC",
+        "geometryAndAssetAuthor": "BuildBench Custom High-Fidelity 3D PBR Asset Pipeline",
+        "redistribution": "Unrestricted (open source / public domain)"
+      },
+      "dimensions": {
+        "widthCm": 6.86,
+        "heightCm": 1.45,
+        "depthCm": 5.34,
+        "scale": "1 unit = 1 cm"
+      },
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "baseRestingY": 0,
+      "stats": {
+        "meshCount": 189,
+        "triangleCount": 3040,
+        "fileSizeBytes": 174404
+      },
+      "pins": [
+        {
+          "id": "3v3",
+          "name": "3.3V Power Rail",
+          "type": "power",
+          "voltage": "3.3V",
+          "relPos": [
+            -1.6,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "5v",
+          "name": "5V Power Rail",
+          "type": "power",
+          "voltage": "5V",
+          "relPos": [
+            -1.2,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "gnd1",
+          "name": "GND (Power)",
+          "type": "ground",
+          "voltage": "0V",
+          "relPos": [
+            -0.8,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "gnd2",
+          "name": "GND (Aux)",
+          "type": "ground",
+          "voltage": "0V",
+          "relPos": [
+            -0.4,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "vin",
+          "name": "VIN (7-12V)",
+          "type": "power",
+          "voltage": "7-12V",
+          "relPos": [
+            0,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a0",
+          "name": "Analog In A0",
+          "type": "analog",
+          "relPos": [
+            0.5,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a1",
+          "name": "Analog In A1",
+          "type": "analog",
+          "relPos": [
+            0.75,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a2",
+          "name": "Analog In A2",
+          "type": "analog",
+          "relPos": [
+            1,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a3",
+          "name": "Analog In A3",
+          "type": "analog",
+          "relPos": [
+            1.25,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a4_sda",
+          "name": "Analog In A4 (SDA)",
+          "type": "analog",
+          "relPos": [
+            1.5,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "a5_scl",
+          "name": "Analog In A5 (SCL)",
+          "type": "analog",
+          "relPos": [
+            1.75,
+            0.5,
+            2.35
+          ]
+        },
+        {
+          "id": "d13",
+          "name": "Digital D13 (Builtin LED)",
+          "type": "digital",
+          "relPos": [
+            -1.6,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d12",
+          "name": "Digital D12",
+          "type": "digital",
+          "relPos": [
+            -1.4,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d11",
+          "name": "Digital D11 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            -1.2,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "gnd_top",
+          "name": "GND (Digital)",
+          "type": "ground",
+          "voltage": "0V",
+          "relPos": [
+            -1,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d10",
+          "name": "Digital D10 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            0.15,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d9_pwm",
+          "name": "Digital D9 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            0.4,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d8",
+          "name": "Digital D8",
+          "type": "digital",
+          "relPos": [
+            0.65,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d7",
+          "name": "Digital D7",
+          "type": "digital",
+          "relPos": [
+            0.9,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d6_pwm",
+          "name": "Digital D6 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            1.15,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d5_pwm",
+          "name": "Digital D5 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            1.4,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d4",
+          "name": "Digital D4",
+          "type": "digital",
+          "relPos": [
+            1.65,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d3",
+          "name": "Digital D3 (PWM~)",
+          "type": "pwm",
+          "relPos": [
+            1.9,
+            0.5,
+            -2.35
+          ]
+        },
+        {
+          "id": "d2",
+          "name": "Digital D2",
+          "type": "digital",
+          "relPos": [
+            2.15,
+            0.5,
+            -2.35
+          ]
+        }
+      ]
+    }
+  }
+}

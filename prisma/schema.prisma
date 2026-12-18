@@ -1,0 +1,94 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Component {
+  id                 String             @id
+  name               String
+  manufacturer       String
+  modelNumber        String
+  categoryId         String
+  categoryName       String
+  subcategory        String
+  imageUrl           String
+  imageAlt           String
+  shortDescription   String
+  description        String
+  operatingVoltage   String
+  currentRating      String?
+  powerConsumption   String?
+  packageType        String
+  datasheetUrl       String?
+  attribution        String
+  license            String
+  verified           Boolean            @default(true)
+  inStock            Boolean            @default(true)
+  specsJson          String             // JSON string: Record<string, string>
+  pinoutJson         String             // JSON string: Array<{ pin: string, name: string, type: string, description: string }>
+  alternativesJson   String             // JSON string: Array<string> (component IDs)
+  compatiblesJson    String             // JSON string: Array<string> (component IDs)
+  createdAt          DateTime           @default(now())
+  updatedAt          DateTime           @updatedAt
+
+  projectRequirements ProjectComponent[]
+
+  @@index([categoryId])
+  @@index([manufacturer])
+}
+
+model Project {
+  id                 String             @id
+  title              String
+  slug               String             @unique
+  disciplineId       String
+  disciplineName     String
+  difficulty         String
+  difficultyBadge    String?
+  shortDescription   String
+  description        String
+  estimatedTime      String
+  estimatedCost      String?
+  imageUrl           String
+  imageAlt           String
+  subtitle           String?
+  featured           Boolean            @default(false)
+  verificationStatus String             @default("Bench-Tested")
+  toolsJson          String             // JSON string: Array<string>
+  tagsJson           String             // JSON string: Array<string>
+  schematicUrl       String?
+  circuitDescription String?
+  assemblyStepsJson  String             // JSON string: Array<{ stepNumber: number, title: string, instruction: string, tip?: string }>
+  sourceCodeJson     String             // JSON string: { language: string, filename: string, code: string, libraries: string[] }
+  testingJson        String             // JSON string: Array<string>
+  troubleshootJson   String             // JSON string: Array<{ issue: string, cause: string, solution: string }>
+  safetyNotesJson    String             // JSON string: Array<string>
+  sourcesJson        String             // JSON string: Array<{ title: string, url: string }>
+  createdAt          DateTime           @default(now())
+  updatedAt          DateTime           @updatedAt
+
+  requiredComponents ProjectComponent[]
+
+  @@index([disciplineId])
+  @@index([difficulty])
+}
+
+model ProjectComponent {
+  id             String    @id @default(uuid())
+  projectId      String
+  componentId    String
+  quantity       Int       @default(1)
+  specifications String?
+  notes          String?
+
+  project        Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  component      Component @relation(fields: [componentId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, componentId])
+  @@index([projectId])
+  @@index([componentId])
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1a1a1a" rx="8"/>
+  <text x="200" y="30" fill="#666" font-family="monospace" font-size="14" text-anchor="middle">MAX7219 8x8 LED Matrix</text>
+  <rect x="40" y="50" width="320" height="300" fill="#1a3a2a" rx="4" stroke="#2a5a3a" stroke-width="2"/>
+  <circle cx="80" cy="90" r="10" fill="#ff2200" />
+  <circle cx="112" cy="90" r="10" fill="#330000" />
+  <circle cx="144" cy="90" r="10" fill="#330000" />
+  <circle cx="176" cy="90" r="10" fill="#ff2200" />
+  <circle cx="208" cy="90" r="10" fill="#330000" />
+  <circle cx="240" cy="90" r="10" fill="#330000" />
+  <circle cx="272" cy="90" r="10" fill="#ff2200" />
+  <circle cx="304" cy="90" r="10" fill="#330000" />
+  <circle cx="80" cy="122" r="10" fill="#330000" />
+  <circle cx="112" cy="122" r="10" fill="#330000" />
+  <circle cx="144" cy="122" r="10" fill="#ff2200" />
+  <circle cx="176" cy="122" r="10" fill="#330000" />
+  <circle cx="208" cy="122" r="10" fill="#330000" />
+  <circle cx="240" cy="122" r="10" fill="#ff2200" />
+  <circle cx="272" cy="122" r="10" fill="#330000" />
+  <circle cx="304" cy="122" r="10" fill="#330000" />
+  <circle cx="80" cy="154" r="10" fill="#330000" />
+  <circle cx="112" cy="154" r="10" fill="#ff2200" />
+  <circle cx="144" cy="154" r="10" fill="#330000" />
+  <circle cx="176" cy="154" r="10" fill="#330000" />
+  <circle cx="208" cy="154" r="10" fill="#ff2200" />
+  <circle cx="240" cy="154" r="10" fill="#330000" />
+  <circle cx="272" cy="154" r="10" fill="#330000" />
+  <circle cx="304" cy="154" r="10" fill="#ff2200" />
+  <circle cx="80" cy="186" r="10" fill="#ff2200" />
+  <circle cx="112" cy="186" r="10" fill="#330000" />
+  <circle cx="144" cy="186" r="10" fill="#330000" />
+  <circle cx="176" cy="186" r="10" fill="#ff2200" />
+  <circle cx="208" cy="186" r="10" fill="#330000" />
+  <circle cx="240" cy="186" r="10" fill="#330000" />
+  <circle cx="272" cy="186" r="10" fill="#ff2200" />
+  <circle cx="304" cy="186" r="10" fill="#330000" />
+  <circle cx="80" cy="218" r="10" fill="#330000" />
+  <circle cx="112" cy="218" r="10" fill="#330000" />
+  <circle cx="144" cy="218" r="10" fill="#ff2200" />
+  <circle cx="176" cy="218" r="10" fill="#330000" />
+  <circle cx="208" cy="218" r="10" fill="#330000" />
+  <circle cx="240" cy="218" r="10" fill="#ff2200" />
+  <circle cx="272" cy="218" r="10" fill="#330000" />
+  <circle cx="304" cy="218" r="10" fill="#330000" />
+  <circle cx="80" cy="250" r="10" fill="#330000" />
+  <circle cx="112" cy="250" r="10" fill="#ff2200" />
+  <circle cx="144" cy="250" r="10" fill="#330000" />
+  <circle cx="176" cy="250" r="10" fill="#330000" />
+  <circle cx="208" cy="250" r="10" fill="#ff2200" />
+  <circle cx="240" cy="250" r="10" fill="#330000" />
+  <circle cx="272" cy="250" r="10" fill="#330000" />
+  <circle cx="304" cy="250" r="10" fill="#ff2200" />
+  <circle cx="80" cy="282" r="10" fill="#ff2200" />
+  <circle cx="112" cy="282" r="10" fill="#330000" />
+  <circle cx="144" cy="282" r="10" fill="#330000" />
+  <circle cx="176" cy="282" r="10" fill="#ff2200" />
+  <circle cx="208" cy="282" r="10" fill="#330000" />
+  <circle cx="240" cy="282" r="10" fill="#330000" />
+  <circle cx="272" cy="282" r="10" fill="#ff2200" />
+  <circle cx="304" cy="282" r="10" fill="#330000" />
+  <circle cx="80" cy="314" r="10" fill="#330000" />
+  <circle cx="112" cy="314" r="10" fill="#330000" />
+  <circle cx="144" cy="314" r="10" fill="#ff2200" />
+  <circle cx="176" cy="314" r="10" fill="#330000" />
+  <circle cx="208" cy="314" r="10" fill="#330000" />
+  <circle cx="240" cy="314" r="10" fill="#ff2200" />
+  <circle cx="272" cy="314" r="10" fill="#330000" />
+  <circle cx="304" cy="314" r="10" fill="#330000" />
+  
+  <rect x="140" y="320" width="120" height="20" fill="#333" rx="2"/>
+  <text x="200" y="334" fill="#aaa" font-family="monospace" font-size="10" text-anchor="middle">MAX7219</text>
+</svg>
